@@ -1,16 +1,16 @@
-University Learning Journey – BSc (Hons) Computer Science, University of Kelaniya
+# University Learning Journey – BSc (Hons) Computer Science, University of Kelaniya
 
 Welcome to my University Learning Journey repository! This repo documents my learning, projects, and growth throughout my 4-year BSc (Hons) in Computer Science at the University of Kelaniya, including my focus on Software Engineering and AI/Data Engineering.
 
-Purpose
+# **Purpose**
 
 This repository serves as:
 
-A personal journal for tracking progress through lectures, labs, assignments, and projects.
+* A personal journal for tracking progress through lectures, labs, assignments, and projects.
 
-A portfolio of practical work, including programming exercises, mini-projects, and AI/data experiments.
+* A portfolio of practical work, including programming exercises, mini-projects, and AI/data experiments.
 
-A reference for recruiters and collaborators to see my growth, skills, and problem-solving abilities over time.
+* A reference for recruiters and collaborators to see my growth, skills, and problem-solving abilities over time.
 
 Structure
 
@@ -19,12 +19,15 @@ The repository is organized by academic year and semester:
 Year_1/
   ├─ Semester_1/
   └─ Semester_2/
+
 Year_2/
   ├─ Semester_1/
   └─ Semester_2/
+
 Year_3/
   ├─ Semester_1/
   └─ Semester_2/
+
 Year_4/
   ├─ Semester_1/
   └─ Semester_2/
