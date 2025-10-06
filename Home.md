@@ -17,21 +17,25 @@ Structure
 The repository is organized by academic year and semester:
 
 Year_1/
+
   ├─ Semester_1/
 
   └─ Semester_2/
 
 Year_2/
+
   ├─ Semester_1/
 
   └─ Semester_2/
 
 Year_3/
+
   ├─ Semester_1/
 
   └─ Semester_2/
 
 Year_4/
+
   ├─ Semester_1/
 
   └─ Semester_2/
